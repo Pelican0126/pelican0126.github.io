@@ -25,6 +25,13 @@ const legacy = {
   '/spendlytics/support.html': '/en/fernbudget/support/',
   // X Bot Blocker's hand-made page became a generated one; its policy was Chinese-first.
   '/x-block/privacy.html': '/x-block/privacy/',
+  // MoTi's app binary and App Store listing still link to the old /work/<product>/<doc>/ layout.
+  '/work/moti/': '/moti/',
+  '/work/moti/privacy/': '/moti/privacy/',
+  '/work/moti/support/': '/moti/support/',
+  '/en/work/moti/': '/en/moti/',
+  '/en/work/moti/privacy/': '/en/moti/privacy/',
+  '/en/work/moti/support/': '/en/moti/support/',
 };
 
 /**
